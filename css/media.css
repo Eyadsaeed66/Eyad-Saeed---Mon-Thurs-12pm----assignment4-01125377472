@@ -35,15 +35,13 @@
     padding: 15px;
   }
 
-  /* اللوجو */
   .logo {
     text-align: center;
     margin-bottom: 10px;
   }
 
-  /* اللينكات */
   .nav-links ul {
-    flex-direction: column;   /* 👈 تحت بعض */
+    flex-direction: column;  
     align-items: center;
     gap: 10px;
   }
@@ -55,7 +53,6 @@
     padding: 10px;
   }
 
-  /* الزرار */
   .subscribe {
     width: 100%;
     margin-top: 10px;
@@ -65,7 +62,6 @@
     margin-bottom: 10px;
   }
 
-  /* اللينكات */
   .nav-links ul {
     flex-direction: column;
     align-items: center;
@@ -79,7 +75,6 @@
     padding: 10px;
   }
 
-  /* الزرار */
   .subscribe {
     width: 100%;
     margin-top: 10px;
